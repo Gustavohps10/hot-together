@@ -1,0 +1,19 @@
+id: gustavohps10-hot-together
+name: Hot Together
+version: 0.0.0
+capabilities:
+  - theme
+author: Gustavo Henrique
+shortDescription: Vice City-inspired theme with light and dark palettes
+description: Give Rastro a sunset palette by day and neon tones at night.
+iconUrl: https://raw.githubusercontent.com/Gustavohps10/hot-together/main/icon.png
+sourceUrl: https://github.com/Gustavohps10/hot-together
+homepage: https://github.com/Gustavohps10/hot-together#readme
+tags:
+  - theme
+  - vice-city
+  - dark
+  - light
+tier: free
+requiredApiVersion: '>=0.19.0'
+main: dist/index.js

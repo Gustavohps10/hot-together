@@ -1,6 +1,6 @@
 id: gustavohps10-hot-together
 name: Hot Together
-version: 0.1.1
+version: 0.1.2
 capabilities:
   - theme
 author: Gustavo Henrique
@@ -16,16 +16,24 @@ tags:
   - light
 tier: free
 main: dist/index.js
-downloadUrl: https://github.com/Gustavohps10/hot-together/releases/download/v0.1.1/gustavohps10-hot-together-0.1.1.tladdon
+downloadUrl: https://github.com/Gustavohps10/hot-together/releases/download/v0.1.2/gustavohps10-hot-together-0.1.2.tladdon
 requiredApiVersion: '>=0.20.0'
 releaseDate: '2026-12-14'
 changelog:
   - Release 0.1.0
 packages:
-  - version: 0.1.1
+  - version: 0.1.2
     requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-14'
+    downloadUrl: https://github.com/Gustavohps10/hot-together/releases/download/v0.1.2/gustavohps10-hot-together-0.1.2.tladdon
+    sha256: 59e8aca19dad49fb39a3c59b83faff41e8386c0e8ef08ed99232a60abbe7ed47
+    size: 183547
+    changelog:
+      - Release 0.1.0
+  - version: 0.1.1
     downloadUrl: https://github.com/Gustavohps10/hot-together/releases/download/v0.1.1/gustavohps10-hot-together-0.1.1.tladdon
+    requiredApiVersion: '>=0.20.0'
+    releaseDate: '2026-12-14'
     sha256: eb6951b00d12cab1189b54abf6ccd9ef8368dc99f4b6d52eca995895c7bdb20f
     size: 182393
     changelog:
@@ -38,5 +46,5 @@ packages:
     size: 182305
     changelog:
       - Release 0.1.0
-sha256: eb6951b00d12cab1189b54abf6ccd9ef8368dc99f4b6d52eca995895c7bdb20f
-size: 182393
+sha256: 59e8aca19dad49fb39a3c59b83faff41e8386c0e8ef08ed99232a60abbe7ed47
+size: 183547

@@ -1,5 +1,12 @@
 # @gustavohps10/hot-together
 
+## 0.1.1
+
+### Patch Changes
+
+- 40970b8: Atualiza @rastrokit/sdk e
+  equiredApiVersion para >=0.20.0.
+
 ## 0.1.0
 
 ### Minor Changes

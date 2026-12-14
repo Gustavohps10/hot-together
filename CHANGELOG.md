@@ -1,5 +1,11 @@
 # @gustavohps10/hot-together
 
+## 0.1.2
+
+### Patch Changes
+
+- 4e2fe90: Sign published Hot Together packages so they can be installed with a Free account.
+
 ## 0.1.1
 
 ### Patch Changes

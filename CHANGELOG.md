@@ -1,5 +1,11 @@
 # @gustavohps10/hot-together
 
+## 0.1.4
+
+### Patch Changes
+
+- 4df8f63: Update @rastrokit/sdk dependency to ^0.22.0.
+
 ## 0.1.3
 
 ### Patch Changes

@@ -17,7 +17,7 @@ tags:
 tier: free
 main: dist/index.js
 downloadUrl: https://github.com/Gustavohps10/hot-together/releases/download/v0.1.4/gustavohps10-hot-together-0.1.4.tladdon
-requiredApiVersion: '>=0.22.0'
+requiredApiVersion: '>=0.23.0'
 releaseDate: '2026-12-19'
 changelog:
   - Release 0.1.0

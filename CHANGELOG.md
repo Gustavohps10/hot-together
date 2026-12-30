@@ -1,5 +1,11 @@
 # @gustavohps10/hot-together
 
+## 0.1.5
+
+### Patch Changes
+
+- 3fb5127: Update `@rastrokit/sdk` to `^0.23.0` and `requiredApiVersion` to `>=0.23.0`.
+
 ## 0.1.4
 
 ### Patch Changes
